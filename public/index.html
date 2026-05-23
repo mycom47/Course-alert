@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Alert — SkillsFuture Monitor</title>
+  <meta name="description" content="Monitor SkillsFuture course availability and get notified when new runs open up">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Course Alert">
+  <link rel="apple-touch-icon" href="/icon-192.svg">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="header-logo">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M14 2L3 8v6c0 5.55 4.68 10.74 11 12 6.32-1.26 11-6.45 11-12V8L14 2z" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="1.5"/>
+        <path d="M10 14l3 3 5-5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Course Alert
+    </div>
+    <p class="header-sub">Monitor SkillsFuture course availability and get notified when new runs open up</p>
+  </div>
+</header>
+
+<div id="notif-banner" class="hidden">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+  Enable notifications to get alerted when watched courses get new runs.
+  <button id="btn-enable-notif">Enable Notifications</button>
+</div>
+
+<main class="main">
+
+  <!-- Search section -->
+  <div class="section-title">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    Find a course
+  </div>
+
+  <div class="search-box">
+    <div class="search-row">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="e.g. Python, Excel, Project Management…"
+        autocomplete="off"
+        autocorrect="off"
+        spellcheck="false"
+      >
+      <button id="btn-search" class="btn-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        Search
+      </button>
+    </div>
+  </div>
+
+  <div id="results-area"></div>
+
+  <div class="divider"></div>
+
+  <!-- Watchlist section -->
+  <div class="watchlist-section">
+    <div class="section-title">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+      My watchlist
+    </div>
+    <div id="watchlist-area">
+      <div class="watchlist-empty">No courses in your watchlist yet.<br>Click "Notify Me" on a course with no available runs to watch it.</div>
+    </div>
+  </div>
+
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
